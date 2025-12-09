@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Loan-form/static/css/main.d6af6791.css",
+    "main.js": "/Loan-form/static/js/main.d9449eec.js",
+    "static/js/453.e69e5a31.chunk.js": "/Loan-form/static/js/453.e69e5a31.chunk.js",
+    "index.html": "/Loan-form/index.html",
+    "main.d6af6791.css.map": "/Loan-form/static/css/main.d6af6791.css.map",
+    "main.d9449eec.js.map": "/Loan-form/static/js/main.d9449eec.js.map",
+    "453.e69e5a31.chunk.js.map": "/Loan-form/static/js/453.e69e5a31.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6af6791.css",
+    "static/js/main.d9449eec.js"
+  ]
+}
