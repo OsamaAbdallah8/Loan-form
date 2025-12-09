@@ -1,0 +1,12 @@
+body {
+    background-color: #24324571;
+}
+.App {
+  text-align: center;
+}
+.in:hover{
+  border-radius: 4px;
+}
+.btn{
+  background-color: gray !important;
+}
